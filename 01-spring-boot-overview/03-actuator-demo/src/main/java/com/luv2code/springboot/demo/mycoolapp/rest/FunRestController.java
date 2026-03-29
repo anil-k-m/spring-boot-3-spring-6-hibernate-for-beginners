@@ -27,6 +27,7 @@ public class FunRestController {
         return "Today is your lucky day.";
     }
 
+    //Sample addition for demo
 }
 
 
